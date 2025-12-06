@@ -1,0 +1,91 @@
+{
+  "address": "Evwy3G8sVnAgfWk6JQZcaVogwTgt1oBeNQLrwr6fyEWG",
+  "metadata": {
+    "name": "clios_archive",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "aggiungi_fatto",
+      "discriminator": [
+        254,
+        167,
+        185,
+        244,
+        26,
+        0,
+        187,
+        174
+      ],
+      "accounts": [
+        {
+          "name": "record",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "author",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "topic",
+          "type": "string"
+        },
+        {
+          "name": "description",
+          "type": "string"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "HistoricalRecord",
+      "discriminator": [
+        113,
+        149,
+        127,
+        152,
+        8,
+        133,
+        183,
+        233
+      ]
+    }
+  ],
+  "types": [
+    {
+      "name": "HistoricalRecord",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "author",
+            "type": "pubkey"
+          },
+          {
+            "name": "timestamp",
+            "type": "i64"
+          },
+          {
+            "name": "topic",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
